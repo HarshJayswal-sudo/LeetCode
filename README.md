@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -424,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0832-flipping-an-image](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/0832-flipping-an-image) |
 | [0876-middle-of-the-linked-list](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Greedy
 |  |
@@ -571,6 +573,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [1143-longest-common-subsequence](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1392-longest-happy-prefix](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1392-longest-happy-prefix) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Simulation
 |  |
 | ------- |
