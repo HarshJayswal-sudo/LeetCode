@@ -783,4 +783,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
