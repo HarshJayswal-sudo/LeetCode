@@ -461,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0832-flipping-an-image](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/0832-flipping-an-image) |
+| [1009-complement-of-base-10-integer](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1009-complement-of-base-10-integer) |
 ## Stack
 |  |
 | ------- |
