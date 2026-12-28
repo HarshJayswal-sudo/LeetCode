@@ -639,6 +639,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1129-shortest-path-with-alternating-colors](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1514-path-with-maximum-probability](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1514-path-with-maximum-probability) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1584-min-cost-to-connect-all-points](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -653,6 +654,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/0207-course-schedule) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/HarshJayswal-sudo/LeetCode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Monotonic Stack
 |  |
 | ------- |
